@@ -229,16 +229,7 @@ def tabify(home: str) -> str:
             '<div class="stats"><div class="stat"><b id="stat-total">·</b><span>篇文章</span></div>'
             f'<div class="stat"><b>{len(names)}</b><span>个学科</span></div>'
             f'<div class="stat"><b>{len(wings)}</b><span>个领域</span></div></div></section>')
-    # Temporary Xiao Si recall entry: disappears when the article is removed.
-    recall_entry = ''
-    if 'misc/xiao4-2027-recall.html' in home:
-        recall_entry = ('<a id="xiao4-recall-entry" href="misc/xiao4-2027-recall.html" '
-                        'style="display:flex;justify-content:space-between;align-items:center;gap:12px;'
-                        'padding:16px 18px;margin:20px 0 0;border:1px solid #b7c9b6;border-radius:12px;'
-                        'background:#e8efe6;color:#245c49;text-decoration:none;font:600 16px/1.65 system-ui;">'
-                        '<span>临时复习 · 2027肖四<br><small style="font-weight:400">40问交互带背 · 手机可用</small></span>'
-                        '<span aria-hidden="true">进入 →</span></a>')
-    front = (f'{CSS}{recall_entry}{hero}<div class="finder"><input id="finder-input" type="search" placeholder="按标题查找文章" aria-label="按标题查找文章" autocomplete="off"></div>'
+    front = (f'{CSS}{hero}<div class="finder"><input id="finder-input" type="search" placeholder="按标题查找文章" aria-label="按标题查找文章" autocomplete="off"></div>'
              f'<div id="results" hidden></div><div class="shelf">{shelf}</div><div class="panel" id="panel" hidden></div>')
     home = re.sub(r'<section class="hero">.*?</section>', '', home, count=1, flags=re.S)
     home = re.sub(r'<nav class="topic-nav".*?</nav>', lambda _: front, home, count=1, flags=re.S)

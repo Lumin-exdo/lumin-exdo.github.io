@@ -3,6 +3,5 @@
   "math/cayley-hamilton.html",
   "net/channel-capacity.html",
   "ai/gpu-intro-relu-flashattention.html",
-  "coa/gpu-intro-relu-flashattention.html",
-  "misc/xiao4-2027-recall.html"
+  "coa/gpu-intro-relu-flashattention.html"
 ]
